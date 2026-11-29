@@ -87,25 +87,37 @@ For each month, the minimum wage used is the wage that was in effect on the firs
 
 1.  `1_wages_vs_groceries.png`
 
+    ![](images/1_wages_vs_groceries.png)
+
     Grocery prices increased faster than minimum wages during 2022 and 2023, before wages began to catch up. The most difficult point was July 2022, when a minimum-wage worker would have needed approximately 268 minutes of work to afford the selected basket.
 
 2.  `2_item_price_increase.png`
+
+    ![](images/2_item_price_increase.png)
 
     The selected grocery basket increased in price by \$12.98, or approximately 27%, over the period studied. Chicken contributed the largest dollar increase at \$3.34, while eggs had one of the largest percentage increases, rising by approximately 41%.
 
 3.  `3_wage_vs_price_by_province.png`
 
+    ![](images/3_wage_vs_price_by_province.png)
+
     Minimum wages increased faster than the selected grocery prices in seven of the ten provinces. British Columbia's wage and grocery price increases were approximately even, while Ontario's wage growth fell slightly behind grocery price growth. Alberta had no increase in its minimum wage over the period measured.
 
 4.  `4_change_in_minutes.png`
+
+    ![](images/4_change_in_minutes.png)
 
     The change in the number of minutes needed to afford the basket varied across provinces. Alberta experienced the largest increase, at approximately 53 additional minutes, while Ontario increased by about six minutes. Newfoundland and Labrador improved by approximately 33 minutes, meaning fewer minutes of work were needed.
 
 5.  `5_wage_needed.png`
 
+    ![](images/5_wage_needed.png)
+
     This graph estimates the hourly minimum wage that would have been needed to maintain the same grocery affordability as before COVID-19. In Alberta, the required wage would have been approximately \$18.80 per hour, compared with the actual minimum wage of \$15 per hour.
 
 6.  `6_heatmap.png`
+
+    ![](images/6_heatmap.png)
 
     The heatmap shows how the number of minutes required to afford the basket changed across provinces and years. For most provinces, 2022 was the most difficult year in the analysis. Alberta stands out because grocery affordability became worse each year over the period.
 
