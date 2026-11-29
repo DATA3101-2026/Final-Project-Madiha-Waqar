@@ -66,7 +66,7 @@ These changes were made directly in the R script rather than by editing the orig
 
 The grocery price files were also checked for missing values. None of the ten selected basket items had missing prices in the provinces and months used in the analysis. The only missing product found was milk (4 litres) in Newfoundland and Labrador, which was not one of the selected basket items.
 
-The analysis focuses on 1- grocery products that provide a consistent way to compare food prices across provinces and over time:
+The basket that i considered included items:
 
 - Milk, 2 litres
 - Eggs, 1 dozen
@@ -79,7 +79,7 @@ The analysis focuses on 1- grocery products that provide a consistent way to com
 - Onions, 1.36 kilograms
 - Apples, per kilogram
 
-One of each product is included in the basket. The basket is intended as a simple comparison tool, not a complete grocery list or a measure of everything a household needs to eat. The analysis includes the 10 Canadian provinces because the project focuses on comparing provincial grocery prices and minimum wages. The territories were not included.
+One of each product is included in the basket. The basket is intended as a simple comparison tool, not a complete grocery list or a measure of everything a household needs to eat.
 
 For each month, the minimum wage used is the wage that was in effect on the first day of that month. When a province had multiple minimum wage changes over the study period, the script matches each month with the most recent wage change that had already taken effect. When the graphs show a Canada-wide result, it represents a simple average of the ten provincial results. Each province is given equal weight rather than being weighted by population.
 

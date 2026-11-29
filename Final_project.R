@@ -88,7 +88,7 @@ basket_affordability <- basket_cost |>
   group_by(province, month) |>
   filter(effective_date == max(effective_date)) |>
   ungroup() |>
-  mutate(minutes_of_work = round(basket_cost_cad / wage * 60, 1))  # minutes of work = cost / hourly wage x 60
+  mutate(minutes_of_work = round(basket_cost_cad / wage * 60, 1))  # minutes of work = cost / hourly wage * 60
 
 
 write_csv(basket_affordability, "data/clean/basket_affordability.csv")
@@ -102,9 +102,6 @@ my_theme <- theme_minimal(base_size = 13) +
   theme(plot.title.position = "plot", legend.position = "top")
 
 # --- Compare two periods -----------------------------------------------------
-# Before COVID = Sept 2019 to Feb 2020, Latest year = Oct 2025 to Sept 2026
-# We average over the months in each period to smooth monthly swings.
-
 before <- basket_affordability |>
   filter(month < as.Date("2020-03-01")) |>
   group_by(province) |>
@@ -126,7 +123,7 @@ compare <- left_join(before, latest, by = "province") |>
          wage_needed    = wage_before * cost_now / cost_before)          # wage to match before
 
 
-# --- Graph 1: Did wages keep up? (Canada, Sept 2019 = 100) -------------------
+# --- Graph 1: Did wages keep up? -------------------
 national <- basket_affordability |>
   group_by(month) |>
   summarise(cost = mean(basket_cost_cad), wage = mean(wage)) |>
@@ -234,7 +231,7 @@ graph5 <- ggplot(compare, aes(y = reorder(province, wage_now - wage_needed))) +
 ggsave("images/5_wage_needed.png", graph5, width = 11, height = 6, bg = "white")
 
 
-# --- Graph 6 (backup slide): Heatmap of hours of work by year ----------------
+# --- Graph 6: Heatmap of hours of work by year ----------------
 annual_hours <- basket_affordability |>
   mutate(year = year(month)) |>
   group_by(province, year) |>
